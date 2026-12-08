@@ -598,13 +598,13 @@ files = [
 
 [[package]]
 name = "zeroconf"
-version = "0.154.0"
+version = "0.154.1"
 description = "A pure python implementation of multicast DNS service discovery"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "zeroconf-0.154.0.tar.gz", hash = "sha256:830315497af9bbd75924c2218cd3b64f0bde0e808ee316aabb5d9288836c0c43"},
+    {file = "zeroconf-0.154.1.tar.gz", hash = "sha256:2fca3578ef75cbb4d623b35679849b7dfbb2ed956910153039354d297e1910b9"},
 ]
 
 [package.dependencies]
